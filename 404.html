@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5865f2">
+  <meta name="description" content="A quick link to Kehlchen.com.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kehlchen">
+  <meta property="og:title" content="Kehlchen — Quick Link">
+  <meta property="og:description" content="This link takes you to the matching page on Kehlchen.com.">
+  <meta property="og:image" content="https://kehlchen.github.io/redirect/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kehlchen — Quick Link">
+  <meta name="twitter:description" content="This link takes you to the matching page on Kehlchen.com.">
+  <meta name="twitter:image" content="https://kehlchen.github.io/redirect/og-image.svg">
+  <title>Redirecting to Kehlchen.com</title>
+  <script>
+    (function () {
+      var target = new URL(window.location.pathname + window.location.search + window.location.hash, "https://kehlchen.com");
+      window.location.replace(target.href);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to the matching page on <a href="https://kehlchen.com/">Kehlchen.com</a>…</p>
+</body>
+</html>
